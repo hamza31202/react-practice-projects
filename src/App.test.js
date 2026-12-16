@@ -1,8 +1,11 @@
 import { render, screen } from '@testing-library/react';
 import App from './App';
 
-test('renders learn react link', () => {
+test('renders the FineWebs navbar and the task tracker', () => {
   render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+  expect(screen.getByText('FineWebs')).toBeInTheDocument();
+  expect(
+    screen.getByRole('heading', { name: /task tracker/i })
+  ).toBeInTheDocument();
+  expect(screen.getByLabelText(/new task/i)).toBeInTheDocument();
 });
