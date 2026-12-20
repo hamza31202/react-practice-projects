@@ -20,6 +20,21 @@ An accessible task tracker built with React hooks:
 
 Source: [`src/components/TaskTracker.js`](src/components/TaskTracker.js)
 
+### Searchable Project Table
+
+An accessible data table for practising derived state and table semantics:
+
+- Live search across project name, stack, type, and year, with a clear button
+- Sortable columns (click again to reverse) with `aria-sort` on the active
+  column header and a visual direction indicator
+- Semantic table markup: `caption`, `scope="col"` / `scope="row"` headers
+- `aria-live` result count and a clear empty state when nothing matches
+- Filtering/sorting logic in a pure, unit-tested helper
+  (`filterAndSortProjects`) that never mutates its input
+- Horizontally scrollable on small screens instead of squashing columns
+
+Source: [`src/components/ProjectTable.js`](src/components/ProjectTable.js)
+
 ## Getting started
 
 ```bash
@@ -37,7 +52,8 @@ npm test
 
 Component tests (React Testing Library) cover adding tasks, rejecting blank
 input, filtering, toggling completion, deleting, and `localStorage`
-persistence.
+persistence, plus project-table search, sorting (including `aria-sort`),
+empty state, and the pure filter/sort helper.
 
 ## Production build
 

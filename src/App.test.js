@@ -8,4 +8,8 @@ test('renders the FineWebs navbar and the task tracker', () => {
     screen.getByRole('heading', { name: /task tracker/i })
   ).toBeInTheDocument();
   expect(screen.getByLabelText(/new task/i)).toBeInTheDocument();
+  expect(
+    screen.getByRole('heading', { name: /searchable project table/i })
+  ).toBeInTheDocument();
+  expect(screen.getByLabelText(/search projects/i)).toBeInTheDocument();
 });

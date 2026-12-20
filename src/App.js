@@ -1,4 +1,5 @@
 import './App.css';
+import ProjectTable from './components/ProjectTable';
 import TaskTracker from './components/TaskTracker';
 
 function App() {
@@ -32,12 +33,18 @@ function App() {
                   Task Tracker
                 </a>
               </li>
+              <li className="nav-item">
+                <a className="nav-link" href="#project-table-heading">
+                  Project Table
+                </a>
+              </li>
             </ul>
           </div>
         </div>
       </nav>
       <main className="app-main">
         <TaskTracker />
+        <ProjectTable />
       </main>
     </>
   );
