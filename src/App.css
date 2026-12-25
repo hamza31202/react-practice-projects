@@ -284,3 +284,87 @@
     padding: 1.25rem;
   }
 }
+
+.faq-accordion {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+  margin-top: 1.5rem;
+  padding: 1.75rem;
+}
+
+.faq-accordion__eyebrow {
+  color: #0f766e;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  margin: 0 0 0.25rem;
+  text-transform: uppercase;
+}
+
+.faq-accordion h2 {
+  font-size: 1.6rem;
+  margin: 0;
+}
+
+.faq-accordion__summary {
+  color: #475569;
+  margin: 0.35rem 0 0;
+}
+
+.faq-accordion__items {
+  margin-top: 1.25rem;
+}
+
+.faq-accordion__item {
+  border-top: 1px solid #e2e8f0;
+}
+
+.faq-accordion__item:last-child {
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.faq-accordion__heading {
+  margin: 0;
+}
+
+.faq-accordion__heading button {
+  align-items: center;
+  background: none;
+  border: 0;
+  color: #0f172a;
+  cursor: pointer;
+  display: flex;
+  font: inherit;
+  font-weight: 600;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: 1rem 0.25rem;
+  text-align: left;
+  width: 100%;
+}
+
+.faq-accordion__heading button:hover {
+  color: #0f766e;
+}
+
+.faq-accordion__icon {
+  color: #0f766e;
+  flex-shrink: 0;
+  font-size: 1.35rem;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.faq-accordion__panel p {
+  color: #475569;
+  margin: 0;
+  padding: 0 0.25rem 1.1rem;
+}
+
+@media (max-width: 560px) {
+  .faq-accordion {
+    padding: 1.25rem;
+  }
+}

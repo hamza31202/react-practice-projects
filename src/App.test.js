@@ -12,4 +12,7 @@ test('renders the FineWebs navbar and the task tracker', () => {
     screen.getByRole('heading', { name: /searchable project table/i })
   ).toBeInTheDocument();
   expect(screen.getByLabelText(/search projects/i)).toBeInTheDocument();
+  expect(
+    screen.getByRole('heading', { name: /accessible faq accordion/i })
+  ).toBeInTheDocument();
 });

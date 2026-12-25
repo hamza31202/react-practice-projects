@@ -1,4 +1,5 @@
 import './App.css';
+import FaqAccordion from './components/FaqAccordion';
 import ProjectTable from './components/ProjectTable';
 import TaskTracker from './components/TaskTracker';
 
@@ -38,6 +39,11 @@ function App() {
                   Project Table
                 </a>
               </li>
+              <li className="nav-item">
+                <a className="nav-link" href="#faq-accordion-heading">
+                  FAQ Accordion
+                </a>
+              </li>
             </ul>
           </div>
         </div>
@@ -45,6 +51,7 @@ function App() {
       <main className="app-main">
         <TaskTracker />
         <ProjectTable />
+        <FaqAccordion />
       </main>
     </>
   );

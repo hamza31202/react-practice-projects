@@ -35,6 +35,20 @@ An accessible data table for practising derived state and table semantics:
 
 Source: [`src/components/ProjectTable.js`](src/components/ProjectTable.js)
 
+### Accessible FAQ Accordion
+
+The WAI-ARIA accordion pattern, practised properly:
+
+- One answer open at a time; clicking the open question closes it
+- `aria-expanded` / `aria-controls` on each header button, answer panels as
+  labelled `region`s, questions as real headings
+- Full keyboard support: **ArrowUp / ArrowDown** (with wrap-around),
+  **Home**, and **End** move between question headers
+- Focus movement logic in a pure, unit-tested helper
+  (`getNextHeaderIndex`)
+
+Source: [`src/components/FaqAccordion.js`](src/components/FaqAccordion.js)
+
 ## Getting started
 
 ```bash
@@ -53,7 +67,9 @@ npm test
 Component tests (React Testing Library) cover adding tasks, rejecting blank
 input, filtering, toggling completion, deleting, and `localStorage`
 persistence, plus project-table search, sorting (including `aria-sort`),
-empty state, and the pure filter/sort helper.
+empty state, and the pure filter/sort helper, plus accordion
+open/close behaviour, ARIA wiring, keyboard navigation, and the pure
+focus-movement helper.
 
 ## Production build
 
