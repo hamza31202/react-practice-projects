@@ -15,4 +15,8 @@ test('renders the FineWebs navbar and the task tracker', () => {
   expect(
     screen.getByRole('heading', { name: /accessible faq accordion/i })
   ).toBeInTheDocument();
+  expect(
+    screen.getByRole('heading', { name: /accessible contact form/i })
+  ).toBeInTheDocument();
+  expect(screen.getByLabelText(/email address/i)).toBeInTheDocument();
 });

@@ -368,3 +368,112 @@
     padding: 1.25rem;
   }
 }
+
+.contact-form {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+  margin-top: 1.5rem;
+  padding: 1.75rem;
+}
+
+.contact-form__eyebrow {
+  color: #0f766e;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  margin: 0 0 0.25rem;
+  text-transform: uppercase;
+}
+
+.contact-form h2 {
+  font-size: 1.6rem;
+  margin: 0;
+}
+
+.contact-form__summary {
+  color: #475569;
+  margin: 0.35rem 0 0;
+}
+
+.contact-form form {
+  margin-top: 1.25rem;
+}
+
+.contact-form__field {
+  margin-bottom: 1rem;
+}
+
+.contact-form__field label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+
+.contact-form__field input,
+.contact-form__field select,
+.contact-form__field textarea {
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  box-sizing: border-box;
+  font: inherit;
+  padding: 0.65rem 0.8rem;
+  width: 100%;
+}
+
+.contact-form__field [aria-invalid='true'] {
+  border-color: #b91c1c;
+}
+
+.contact-form__field input:focus-visible,
+.contact-form__field select:focus-visible,
+.contact-form__field textarea:focus-visible,
+.contact-form__submit:focus-visible {
+  outline: 3px solid rgba(15, 118, 110, 0.45);
+  outline-offset: 2px;
+}
+
+.contact-form__hint {
+  color: #64748b;
+  font-size: 0.85rem;
+  margin: 0.35rem 0 0;
+  text-align: right;
+}
+
+.contact-form__error {
+  color: #b91c1c;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin: 0.35rem 0 0;
+}
+
+.contact-form__submit {
+  background: #0f766e;
+  border: 1px solid #0f766e;
+  border-radius: 10px;
+  color: #ffffff;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 600;
+  padding: 0.65rem 1.1rem;
+}
+
+.contact-form__submit:hover {
+  background: #115e59;
+}
+
+.contact-form__success {
+  background: #ecfdf5;
+  border: 1px solid #6ee7b7;
+  border-radius: 10px;
+  color: #065f46;
+  margin: 1rem 0 0;
+  padding: 0.8rem 1rem;
+}
+
+@media (max-width: 560px) {
+  .contact-form {
+    padding: 1.25rem;
+  }
+}

@@ -1,4 +1,5 @@
 import './App.css';
+import ContactForm from './components/ContactForm';
 import FaqAccordion from './components/FaqAccordion';
 import ProjectTable from './components/ProjectTable';
 import TaskTracker from './components/TaskTracker';
@@ -44,6 +45,11 @@ function App() {
                   FAQ Accordion
                 </a>
               </li>
+              <li className="nav-item">
+                <a className="nav-link" href="#contact-form-heading">
+                  Contact Form
+                </a>
+              </li>
             </ul>
           </div>
         </div>
@@ -52,6 +58,7 @@ function App() {
         <TaskTracker />
         <ProjectTable />
         <FaqAccordion />
+        <ContactForm />
       </main>
     </>
   );

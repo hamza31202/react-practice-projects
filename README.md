@@ -49,6 +49,21 @@ The WAI-ARIA accordion pattern, practised properly:
 
 Source: [`src/components/FaqAccordion.js`](src/components/FaqAccordion.js)
 
+### Accessible Contact Form
+
+Form validation practised the accessible way:
+
+- Pure, unit-tested `validateContactForm` helper (name, email format,
+  project type, message length 20–500) — every broken rule reported at once
+- Inline errors linked to their fields with `aria-invalid` +
+  `aria-describedby`, not colour alone
+- Submitting with errors moves focus to the first invalid field
+- Fixing a field clears only that field's error
+- Success is announced via `role="status"` and the form resets
+  (demo only — nothing is sent)
+
+Source: [`src/components/ContactForm.js`](src/components/ContactForm.js)
+
 ## Getting started
 
 ```bash
@@ -69,7 +84,9 @@ input, filtering, toggling completion, deleting, and `localStorage`
 persistence, plus project-table search, sorting (including `aria-sort`),
 empty state, and the pure filter/sort helper, plus accordion
 open/close behaviour, ARIA wiring, keyboard navigation, and the pure
-focus-movement helper.
+focus-movement helper, plus contact-form validation rules, linked inline
+errors with focus management, per-field error clearing, and the success
+announcement.
 
 ## Production build
 
